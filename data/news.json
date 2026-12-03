@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:30:20.551Z",
+  "generatedAt": "2026-12-03T15:30:59.074Z",
   "sources": [
     {
       "name": "Apple",
@@ -58,24 +58,24 @@
       "humanUrl": "https://www.nytimes.com/section/business",
       "items": [
         {
-          "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
-          "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html",
-          "content": "Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community."
+          "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
+          "link": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
+          "content": "OSHA wrote to suggest that the state improve education and inspections instead of outlawing a product linked to a deadly lung disease."
         },
         {
-          "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-          "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-          "content": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company."
+          "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+          "content": ""
         },
         {
-          "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-          "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-          "content": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production."
+          "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+          "content": ""
         },
         {
-          "title": "Silicon Valley’s A.I. Giants Have Become Prize Targets for Spies",
-          "link": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
-          "content": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed littl"
+          "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
+          "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+          "content": "Bitcoin fell to its lowest level in more than two years, as federal agencies warned that A.I. could threaten the systems that crypto currencies rely on."
         }
       ]
     }
