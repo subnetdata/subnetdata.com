@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:19:13.734Z",
+  "generatedAt": "2026-12-12T06:17:25.976Z",
   "sources": [
     {
       "name": "Apple",
@@ -58,24 +58,24 @@
       "humanUrl": "https://www.nytimes.com/section/business",
       "items": [
         {
-          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-          "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-          "content": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks."
+          "title": "Inside the Tumult at New York Public Radio",
+          "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+          "content": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years."
         },
         {
-          "title": "James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance",
-          "link": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
-          "content": "The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise."
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "link": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+          "content": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence."
         },
         {
-          "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-          "link": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-          "content": "Pedro Pizarro led Edison International, parent company of Southern California Edison, for a decade, including through the fire that destroyed Altadena, Calif."
+          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+          "content": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years."
         },
         {
-          "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-          "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-          "content": "Some states experienced outages into Thursday, as the federal government opened an investigation."
+          "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+          "link": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+          "content": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire."
         }
       ]
     }
