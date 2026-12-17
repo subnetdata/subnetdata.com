@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:28:49.519Z",
+  "generatedAt": "2026-12-17T18:10:13.278Z",
   "sources": [
     {
       "name": "Apple",
@@ -58,24 +58,24 @@
       "humanUrl": "https://www.nytimes.com/section/business",
       "items": [
         {
-          "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
-          "link": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-          "content": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028."
+          "title": "Senators Ask Nvidia’s Board and Others to Testify",
+          "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+          "content": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing."
         },
         {
-          "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-          "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-          "content": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act."
+          "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+          "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+          "content": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers."
         },
         {
-          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-          "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-          "content": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission."
+          "title": "European Central Bank Raises Rates for Third Time This Year",
+          "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+          "content": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation."
         },
         {
-          "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
-          "link": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
-          "content": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a"
+          "title": "Howard Lutnick in the Hot Seat",
+          "link": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+          "content": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors."
         }
       ]
     }
