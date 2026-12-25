@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:20:40.708Z",
+  "generatedAt": "2026-12-25T19:09:07.243Z",
   "sources": [
     {
       "name": "Apple",
@@ -58,24 +58,24 @@
       "humanUrl": "https://www.nytimes.com/section/business",
       "items": [
         {
-          "title": "Diesel Prices Dip Below $5 for First Time in Months",
-          "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-          "content": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war."
+          "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+          "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+          "content": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech."
         },
         {
-          "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-          "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-          "content": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees."
+          "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+          "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+          "content": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living."
         },
         {
-          "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
-          "link": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-          "content": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount."
+          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+          "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+          "content": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business."
         },
         {
-          "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-          "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-          "content": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling."
+          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+          "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+          "content": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia."
         }
       ]
     }
